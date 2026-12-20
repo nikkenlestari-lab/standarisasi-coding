@@ -1,7 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1797751545003" clover="3.2.0">
-  <project timestamp="1797751545003" name="All files">
-    <metrics statements="13" coveredstatements="13" conditionals="12" coveredconditionals="12" methods="4" coveredmethods="4" elements="29" coveredelements="29" complexity="0" loc="13" ncloc="13" packages="1" files="1" classes="1"/>
+<coverage generated="1797756554782" clover="3.2.0">
+  <project timestamp="1797756554782" name="All files">
+    <metrics statements="38" coveredstatements="38" conditionals="37" coveredconditionals="37" methods="15" coveredmethods="15" elements="90" coveredelements="90" complexity="0" loc="38" ncloc="38" packages="1" files="2" classes="2"/>
+    <file name="ShoppingCart.js" path="D:\semester3\standarisasi coding\Minggu-11\src\ShoppingCart.js">
+      <metrics statements="25" coveredstatements="25" conditionals="25" coveredconditionals="25" methods="11" coveredmethods="11"/>
+      <line num="3" count="16" type="stmt"/>
+      <line num="7" count="14" type="cond" truecount="5" falsecount="0"/>
+      <line num="8" count="1" type="stmt"/>
+      <line num="10" count="13" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="13" count="12" type="stmt"/>
+      <line num="14" count="12" type="cond" truecount="2" falsecount="0"/>
+      <line num="15" count="1" type="cond" truecount="2" falsecount="0"/>
+      <line num="17" count="11" type="cond" truecount="2" falsecount="0"/>
+      <line num="22" count="2" type="stmt"/>
+      <line num="23" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="24" count="1" type="stmt"/>
+      <line num="26" count="1" type="stmt"/>
+      <line num="30" count="5" type="stmt"/>
+      <line num="31" count="5" type="stmt"/>
+      <line num="37" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="38" count="1" type="stmt"/>
+      <line num="40" count="4" type="cond" truecount="4" falsecount="0"/>
+      <line num="41" count="1" type="stmt"/>
+      <line num="43" count="3" type="stmt"/>
+      <line num="44" count="3" type="stmt"/>
+      <line num="45" count="3" type="stmt"/>
+      <line num="49" count="2" type="stmt"/>
+      <line num="53" count="1" type="stmt"/>
+      <line num="57" count="1" type="stmt"/>
+    </file>
     <file name="User.js" path="D:\semester3\standarisasi coding\Minggu-11\src\User.js">
       <metrics statements="13" coveredstatements="13" conditionals="12" coveredconditionals="12" methods="4" coveredmethods="4"/>
       <line num="3" count="9" type="cond" truecount="4" falsecount="0"/>

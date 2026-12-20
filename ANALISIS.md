@@ -1,10 +1,6 @@
 \# Analisis Kasus: Tim dengan 15 Developer
 
-
-
 \## 1. Identifikasi Masalah
-
-
 
 Berdasarkan skenario:
 
@@ -16,11 +12,7 @@ Berdasarkan skenario:
 
 \- Bug production setiap minggu
 
-
-
 \### Masalah Utama:
-
-
 
 | # | Masalah | Dampak |
 
@@ -36,45 +28,26 @@ Berdasarkan skenario:
 
 | 5 | Tidak ada quality gate | Tidak ada standar minimum kualitas |
 
-
-
 \### Akar Masalah:
-
-
 
 \*\*"Kurangnya standarisasi proses integrasi kode"\*\* — semua developer bekerja tanpa kontrak yang jelas tentang bagaimana kode diintegrasikan.
 
-
-
 \## 2. Standar yang Harus Diterapkan Pertama
 
-
-
 \### Prioritas 1 (Minggu 1-2): Branch Protection + Code Review
-
-
 
 \- Alasan: Menghentikan pendarahan (stop the bleeding). Tanpa ini, semua perbaikan lain akan sia-sia karena `main` tetap bisa rusak.
 
 \- Aksi: Aktifkan branch protection di `main`, wajib 1 reviewer.
 
-
-
 \### Prioritas 2 (Minggu 3-4): CI Sederhana
-
-
 
 \- Alasan: Deteksi dini masalah sebelum masuk ke production.
 
 \- Aksi: GitHub Actions minimal — lint + test.
 
-
-
 \### Prioritas 3 (Minggu 5-8): Naikkan Coverage Bertahap
-
-
 
 \- Alasan: Tidak bisa langsung 80% dari 25% (terlalu besar lompatan).
 
 \- Aksi: Target +10% per 2 minggu.
-
