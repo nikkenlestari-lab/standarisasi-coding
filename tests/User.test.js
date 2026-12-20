@@ -39,12 +39,16 @@ describe('User', () => {
       expect(() => new User('John', '', 25)).toThrow('Invalid email');
     });
 
-   test('should throw error when age is negative', () => {
-     expect(() => new User('John', 'john@test.com', -1)).toThrow('Invalid age');
-   });
+    test('should throw error when age is negative', () => {
+      expect(() => new User('John', 'john@test.com', -1)).toThrow(
+        'Invalid age'
+      );
+    });
 
-   test('should throw error when age exceeds 150', () => {
-     expect(() => new User('John', 'john@test.com', 151)).toThrow('Invalid age');
-   });
+    test('should throw error when age exceeds 150', () => {
+      expect(() => new User('John', 'john@test.com', 151)).toThrow(
+        'Invalid age'
+      );
+    });
   });
 });
